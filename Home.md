@@ -1,1 +1,1 @@
-Welcome to the DroidSeries wiki!
+Welcome to the DroidShows wiki!
